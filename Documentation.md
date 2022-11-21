@@ -35,9 +35,9 @@ To create an object pool, simply add an ObjectPool component to any actor or use
 ## Functions <a name="3"></a>
 
 
-* **Add Actors to Pool** & **Simple Add Actors to Pool**  <a name="4"></a>  
-_Both functions are used to add actors to the pool. The difference is only in the outputs._  
-![image](https://user-images.githubusercontent.com/70235910/147885083-9189bc85-b69d-4b3d-ae94-f3b6cb76e94d.png)
+* **Add Actors to Pool**  <a name="4"></a>  
+_Function is used to add actors to the pool. 
+_todo: image_
 
 
 * **Spawn Actor from Pool**  <a name="5"></a>  
