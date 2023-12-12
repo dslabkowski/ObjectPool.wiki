@@ -11,8 +11,9 @@
   * [Has Pool Free Actor](#9)
   * [IsActorInUse](#10)
 * [Dispatchers](#11)
-  * [On Actor Begin Spawned from Pool](#12)
+  * [On Actor Spawned from Pool](#12)
   * [On Actor Returned to Pool](#13)
+* [Interface](#14)
 
 ***
 
@@ -26,9 +27,9 @@ To create an object pool, simply add an ObjectPool component to any actor or use
 
 ### Initial settings <a name="2"></a>
 * **SpawnPoolObjectsOnBeginPlay** - Specifies whether the pool should be filled at BeginPlay time. If false you have to fill it yourself during the game using _AddActorsToPool_ function.  
-* **PoolActor** - Specifies what class of actors to be in the pool. It cannot be changed during the game.  
+* **PoolActorClass** - Specifies what class of actors to be in the pool. It cannot be changed during the game.  
 * **InitialPoolSize** - If the variable **SpawnPoolObjectsOnBeginPlay** is true, as many actors will be created as this variable is set to.  
-![image](https://user-images.githubusercontent.com/70235910/147883888-18030bba-4e4b-42a8-ae7b-c874b353bc6e.png)
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/a8865653-6703-4ffc-8856-c02c5e297166)
 
 ***
 
@@ -36,25 +37,25 @@ To create an object pool, simply add an ObjectPool component to any actor or use
 
 
 * **Add Actors to Pool**  <a name="4"></a>  
-_Function is used to add actors to the pool. 
-_todo: image_
+_Adds the specified number of actors to the pool._ \
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/a1f5cb01-6b59-4ece-a53d-1edf3e64aa94)
 
 
 * **Spawn Actor from Pool**  <a name="5"></a>  
 _Returns and "spawns" an actor from the pool. If the pool is empty or all in use and the input variable "SpawnActorIfPoolIsEmpty" equals false the function will return nullptr._  
 _This function: **show an actor, enable collisions, and turns on tick**._   
-![image](https://user-images.githubusercontent.com/70235910/147885236-57056c3c-e8d8-4a7f-a0c4-382ecb68c098.png)
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/181bab5e-fe32-4ec5-ae78-200b8ce4fdb8)
 
 
 * **Return Actor to Pool**  <a name="6"></a>  
 _Function that returns actor back to the pool._  
 _This function: **hide an actor, disable collisions, and turns off tick**._  
-![image](https://user-images.githubusercontent.com/70235910/147885255-7a7c18f5-d5cd-4eb1-a89d-971f6d3adb86.png)
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/1635769c-8464-44da-b977-7fd1bca6c2ca)
 
 
 * **Get Active/Inactive Actors from Pool**  <a name="7"></a>  
 _Functions that returns array of active/inactive actors in the pool._  
-![image](https://user-images.githubusercontent.com/70235910/147885402-9cf7061f-11a3-4e79-b3d0-9c7af88afb64.png)
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/d0924d7b-808a-449f-a357-16b85e5b7e62)
 
 
 * **Get Pool Size**  <a name="8"></a>  
@@ -76,12 +77,17 @@ _Is given actor used by this pool right now?_
 ## Dispatchers <a name="11"></a>
 
 
-* **On Actor Begin Spawned from Pool** <a name="12"></a>  
+* **On Actor Spawned from Pool** <a name="12"></a>  
 _Dispatcher, which is called each time an actor is pulled from the pool._  
-![image](https://user-images.githubusercontent.com/70235910/147885822-24c7678a-864d-49b1-afa8-a3cadcf83786.png)
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/f7789001-c545-45a0-b98f-a206f9c86b49)
 
 
 * **On Actor Returned to Pool** <a name="13"></a>  
 _Dispatcher, which is called each time an actor returns to the pool and becomes inactive._  
-![image](https://user-images.githubusercontent.com/70235910/147885846-486999da-0920-4844-8644-5b2a5f05a23b.png)
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/743d4239-6b4e-45f6-90f7-2ebd0c851f9d)
 
+***
+
+## Interface <a name="14"></a>
+Interface can be added to the actor that is used in the pool. Called when the actor is Spawned/Despawned from the pool. \
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/73f27bfc-9a8f-4f9e-995c-3b56762185ad)
