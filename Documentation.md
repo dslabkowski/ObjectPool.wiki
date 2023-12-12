@@ -60,17 +60,17 @@ _Functions that returns array of active/inactive actors in the pool._
 
 * **Get Pool Size**  <a name="8"></a>  
 _Return total number of actors in the pool._  
-![image](https://user-images.githubusercontent.com/70235910/147885458-9640052a-9f53-43b8-9e46-534065804bdc.png)
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/569f7c1f-84e8-4636-be9b-c31ff722da46)
 
 
 * **Has Pool Free Actor**  <a name="9"></a>  
 _Returns whether the pool has at least one free actor._  
-![image](https://user-images.githubusercontent.com/70235910/147885495-ca62ef87-b356-48f3-b733-da7f0fcbf136.png)
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/79026141-c07d-4283-a966-38ad862b32ab)
 
 
 * **Is Actor in Use**  <a name="10"></a>  
 _Is given actor used by this pool right now?_  
-![image](https://user-images.githubusercontent.com/70235910/147885504-32018b0b-3bcb-4553-b51b-92e6c2872c9d.png)
+![image](https://github.com/dslabkowski/ObjectPool/assets/70235910/919953b0-373f-4c10-9908-38870e20a14d)
 
 ***
 
